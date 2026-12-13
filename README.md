@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Lin Han Ting 👋
 
-<!--
-**linhanting0724-coder/linhanting0724-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Interested in Artificial Intelligence, AIoT,
+Machine Learning and Smart Manufacturing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+### NVIDIA Deep Learning Institute (DLI)
+
+- Course: Fundamentals of Deep Learning
+- Certificate: Certificate of Competency
+- Issued: December 13, 2026
+- [View Verified Certificate]https://learn.nvidia.com/certificates?id=bblh4R5RSKKxZy2kOvWqMg#
+
+## Projects
+
+### Smart Factory AIoT
+
+智慧工廠預測性維護與決策輔助系統
+
+- Python
+- SQLite
+- Random Forest
+- Ollama LLM
+- Streamlit
+
+[GitHub Repository](https://github.com/linhanting0724-coder/Smart-Factory-AIoT)
+
+[Live Demo](https://smart-factory-aiot-demo.streamlit.app)
